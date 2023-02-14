@@ -1,22 +1,5 @@
 # SARS-CoV-2 HaploGraph
 
-## Usage
-
-...
-
-## Acknowledgement
-
-...
-
-## Data Download
-
-...
-
-## Reference
-
-...
-
-## Authors
-
-...
+* [English Documentation](English-Document)
+* [Japanese Documentation](https://github.com/ktym/covid19/wiki/Japanese-Document)
 
